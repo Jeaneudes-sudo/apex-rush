@@ -1,0 +1,9 @@
+{
+  "name": "apex-rush",
+  "version": "1.0.0",
+  "description": "Apex Rush : mini-jeux d'action multijoueurs (2 à 10 joueurs) à héberger soi-même",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}

@@ -1,0 +1,21 @@
+APEX RUSH - version à héberger soi-même
+========================================
+Avec cette version, tes amis ouvrent un simple lien (ton site) et jouent tout de suite,
+sans compte et sans claude.ai.
+
+1) Essai sur ton PC
+   - Installe Node.js (version 18 ou plus) : https://nodejs.org
+   - Dans ce dossier : npm install   puis   npm start
+   - Ouvre http://localhost:3000
+
+2) Mettre en ligne (pour que tout le monde y joue)
+   Il faut un hébergeur qui fait tourner Node.js et accepte les WebSocket
+   (Render, Railway, Fly.io, un petit VPS...). Réglages typiques :
+   - Commande de build : npm install
+   - Commande de démarrage : npm start
+   - Le port est lu dans la variable PORT (déjà géré).
+   Une fois en ligne, ton lien ressemble à https://ton-site.exemple/ :
+   crée un salon, copie le lien du salon et envoie-le.
+
+Fichiers : server.js (serveur + relais temps réel), public/index.html (le jeu).
+Limites : 12 joueurs par salon, messages limités en taille et en débit.
